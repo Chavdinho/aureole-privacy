@@ -1,6 +1,6 @@
 # Aureole privacy policy
 
-*Last updated: 7 November 2026. Applies to Aureole from Google Play (package `app.aureole.play`), version 1.0.0 and later.*
+*Last updated: 17 November 2026. Applies to Aureole from Google Play (package `app.aureole.play`), version 1.0.0 and later.*
 
 **In short:** Aureole shows your notifications in a pill around your phone's camera. It reads them on your phone, uses them only to draw the pill, and keeps nothing it doesn't need. It has no internet access, so nothing it reads can leave your phone. There are no accounts, ads, analytics or trackers.
 
@@ -19,6 +19,7 @@ Aureole does not ask for, and cannot get: internet access, your location, your c
 
 ## What Aureole keeps
 
+- **A settings file, only if you ask for one.** "Save settings to a file" writes your looks (including the ones you saved and any you gave an app or feature) and your choices of which apps use the pill, which it hides over and which alerts to clear from the shade, to a file in the place you pick with Android's file picker (Downloads, a drive, a USB stick). Aureole doesn't send it anywhere. The file lists the apps you've set rules for, so treat it as private. It never holds notification content, purchases, mutes, a pause, permissions, or the state of the guided setup, and restoring it never unlocks anything: purchases come only from Google Play. "Restore settings from a file" reads a file you choose and replaces those settings after you confirm.
 - **Your settings**, on your phone only: your looks, which apps use the pill, which apps it hides over, which alerts to clear from the shade, apps you've muted for an hour (with the time the mute ends), the time a pause ends if you've paused Aureole, and whether Aureole Pro is unlocked. Snoozing hands the notification back to Android, which shows it again later.
 - **A short memory while an event is live**, such as a match's score and its goals so far, or a parcel's stops left, delivery window and item name from the parcel app's alerts, held in memory and gone when the event ends (full time, delivered, the end of the day) or the app stops.
 - **On the lock screen**, while your phone is locked with a PIN, pattern or password, the pill shows only which app a notification or message is from, never what it says, and offers no reply until you unlock.
@@ -26,7 +27,7 @@ Aureole does not ask for, and cannot get: internet access, your location, your c
 
 ## Sharing
 
-Aureole shares nothing with anyone, because it has no internet access. Android's cloud backup is switched off for Aureole. If you move to a new phone by cable or tap-to-transfer, only your settings move with you; Aureole Pro is restored from Google Play.
+Aureole shares nothing with anyone, because it has no internet access. Android's cloud backup is switched off for Aureole. If you move to a new phone by cable or tap-to-transfer, only your settings move with you; Aureole Pro is restored from Google Play. A settings file you save yourself (above) goes only where you put it.
 
 ## Your choices
 
