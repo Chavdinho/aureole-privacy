@@ -1,6 +1,6 @@
 # Aureole privacy policy
 
-*Last updated: 17 November 2026. Applies to Aureole from Google Play (package `app.aureole.play`), version 1.0.0 and later.*
+*Last updated: 29 November 2026. Applies to Aureole from Google Play (package `app.aureole.play`), version 1.0.0 and later.*
 
 **In short:** Aureole shows your notifications in a pill around your phone's camera. It reads them on your phone, uses them only to draw the pill, and keeps nothing it doesn't need. It has no internet access, so nothing it reads can leave your phone. There are no accounts, ads, analytics or trackers.
 
@@ -28,6 +28,8 @@ Aureole does not ask for, and cannot get: internet access, your location, your c
 ## Sharing
 
 Aureole shares nothing with anyone, because it has no internet access. Android's cloud backup is switched off for Aureole. If you move to a new phone by cable or tap-to-transfer, only your settings move with you; Aureole Pro is restored from Google Play. A settings file you save yourself (above) goes only where you put it.
+
+**Send feedback** opens a draft in your own email app. It starts with your phone's make and model, its Android version, Aureole's version and your screen's measurements (including where Android says the camera is), which you can read, change or delete. Nothing is sent unless you send it.
 
 ## Your choices
 
