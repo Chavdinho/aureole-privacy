@@ -1,35 +1,38 @@
 # Aureole terms of service
 
-*Last updated: 7 November 2026. Applies to Aureole from Google Play (package `app.aureole.play`), version 1.0.0 and later.*
+*Last updated: 1 December 2026. Applies to Aureole from Google Play (package `app.aureole.play`), version 1.0.0 and later.*
 
-**In short:** Aureole is free to use, and Aureole Pro is a one-off purchase through Google Play. Use it on your own phones, don't rely on it as your only way to see urgent alerts, and nothing here takes away your legal rights as a consumer.
+**In short:** Aureole is free to use. Optional packs, Aureole Complete and tips are one-off purchases through Google Play. Use it on your own phones, don't rely on it as your only way to see urgent alerts, and nothing here takes away your legal rights as a consumer.
 
 ## Who we are
 
-Aureole is made by Ajay Chavda, an independent developer in the United Kingdom ("we", "us"). You can reach us at [chavdinho@gmail.com](mailto:chavdinho@gmail.com). These terms are an agreement between you and us about using Aureole. Google Play's own terms also apply to downloading the app and to buying Pro.
+Aureole is made by Ajay Chavda, an independent developer in the United Kingdom ("we", "us"). You can reach us at [chavdinho@gmail.com](mailto:chavdinho@gmail.com). These terms are an agreement between you and us about using Aureole. Google Play's own terms also apply to downloading the app and to anything you buy in it.
 
 ## Using Aureole
 
 - We give you a personal, non-exclusive licence to install and use Aureole on Android devices you own or control, for your own private use.
-- Please don't copy, sell or redistribute Aureole, get around the check that unlocks Aureole Pro, or use Aureole to break the law or anyone else's rights.
+- Please don't copy, sell or redistribute Aureole, get around the check that unlocks what you've bought, or use Aureole to break the law or anyone else's rights.
 - Aureole needs notification access and its accessibility service to work. What it reads, and why, is explained in the app and in our [privacy policy](./). You can switch either off at any time in Android's settings.
 
-## Aureole Pro
+## Packs, Aureole Complete and tips
 
-- Aureole Pro is a one-off purchase that unlocks extra features for as long as you use Aureole. At the moment those are:
-  - a second live activity in a circle beside the pill
-  - the sideways swipe that tucks the pill into a circle
-  - the double-tap quick menu
-  - every look, the full look editor, and a different look for each app
+- Each pack is a one-off purchase that unlocks extra features for as long as you use Aureole. At the moment they are:
+  - **Two at once:** live circles beside the pill, the sideways swipe that tucks the pill into a circle, and moving a circle anywhere on the screen
+  - **Studio:** the full look editor, every colour and font, and a different look for each app or feature
+  - **Quick menu:** the double-tap menu on the pill
+  - **Glass & Ocean looks:** two extra looks
+  - **Effects:** animations for each kind of news as it arrives
+- **Aureole Complete** is a one-off purchase of every pack, including packs added later.
+- **Tips** unlock nothing. They are a thank-you, and they can't be restored or refunded through the app.
 - The price is shown in Google Play before you buy. Google Play takes the payment, and we never see your payment details.
-- Pro belongs to the Google account you bought it with. Reinstall Aureole or move to a new phone signed in to that account, and **Restore** unlocks it again. It can't be moved to a different Google account.
-- We keep improving Aureole, and features may change. We won't take away the main Pro features you've paid for, unless a change to Android or to Google Play's rules makes that necessary. If that happens, we'll tell you in the app.
+- What you buy belongs to the Google account you bought it with. Reinstall Aureole or move to a new phone signed in to that account, and **Restore** unlocks it again (Aureole also restores it by itself when it opens). It can't be moved to a different Google account.
+- We keep improving Aureole, and features may change. We won't take away the main features of a pack you've paid for, unless a change to Android or to Google Play's rules makes that necessary. If that happens, we'll tell you in the app.
 
 ## Refunds and your rights
 
 - You can ask Google Play for a refund under its refund policy. You can also contact us, and we'll help where we can.
 - As a consumer, you have legal rights. Digital content you buy must be as described, fit for purpose and of satisfactory quality. If it isn't, you're entitled to a remedy such as a repair or a refund. **Nothing in these terms affects your legal rights.**
-- When you buy Pro, it unlocks straight away. So, as the law allows, the 14-day right to cancel a purchase of digital content ends once Pro is unlocked. Your other rights stay as they are.
+- When you buy a pack or Complete, it unlocks straight away. So, as the law allows, the 14-day right to cancel a purchase of digital content ends once it is unlocked. Your other rights stay as they are.
 
 ## What Aureole can and can't promise
 
